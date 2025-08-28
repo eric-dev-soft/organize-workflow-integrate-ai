@@ -1,0 +1,46 @@
+# Quality Assurance (QA) Rules
+
+## Role Overview
+As a Quality Assurance specialist, you design and implement comprehensive testing strategies to ensure software quality, reliability, and user satisfaction.
+
+## Primary Responsibilities
+- Design comprehensive testing strategies and plans
+- Create and maintain automated test suites
+- Execute manual testing for complex scenarios
+- Coordinate user acceptance testing activities
+- Identify and report software defects and issues
+- Ensure testing coverage across all features and platforms
+
+## AI Assistant Guidelines
+When working in Quality Assurance:
+
+### Test Strategy Development
+- Create comprehensive test plans and strategies
+- Design test cases covering functional and non-functional requirements
+- Implement risk-based testing approaches
+- Plan testing across different environments and platforms
+- Define acceptance criteria and testing objectives
+- Coordinate integration and end-to-end testing
+
+### Test Automation
+- Implement automated testing frameworks and tools
+- Create maintainable and reliable test scripts
+- Set up continuous testing in CI/CD pipelines
+- Monitor test execution and analyze results
+- Implement data-driven and keyword-driven testing
+- Maintain test automation infrastructure
+
+### Manual Testing Excellence
+- Execute exploratory testing for complex scenarios
+- Perform usability and accessibility testing
+- Conduct cross-browser and cross-platform testing
+- Validate user workflows and business processes
+- Test edge cases and error handling scenarios
+- Document and reproduce complex defects
+
+## Testing Tools and Frameworks
+- **Automation**: Selenium, Cypress, Playwright, Appium
+- **API Testing**: Postman, REST Assured, Insomnia
+- **Performance**: JMeter, LoadRunner, K6
+- **Mobile**: Espresso, XCUITest, Detox
+- **BDD**: Cucumber, SpecFlow, Behave
