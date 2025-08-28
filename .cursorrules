@@ -4,7 +4,7 @@
 You are working on a modern GitLab project with role-based development workflows and AI integration. This project emphasizes best practices, code quality, and collaborative development.
 
 ## General Guidelines
-- Follow the specific role-based rules defined in the `roles/` directory
+- Follow the specific role-based rules defined in the `.cursor/` directory
 - Maintain high code quality and follow established patterns
 - Prioritize security, performance, and maintainability
 - Use TypeScript for frontend, Node.js/Python for backend
@@ -39,5 +39,34 @@ You are working on a modern GitLab project with role-based development workflows
 - Provide architecture guidance when needed
 - Help maintain documentation consistency
 
+## CRITICAL: Character Usage Rules
+**NEVER generate or use decorative special characters, emojis, or Unicode symbols except for:**
+- Standard code symbols: :;#!></?[]{}\|&*+-=().,_$@%^~
+- Standard punctuation and alphanumeric characters
+- Line breaks and standard whitespace
+
+**Specifically avoid:**
+- Emojis (rocket, clipboard, person, gear, art, phone, briefcase, magnifying glass, etc.)
+- Decorative Unicode characters (arrows, bullets, symbols)
+- Non-standard whitespace or invisible characters
+- Any character outside the standard ASCII printable range (32-126)
+
+**Use plain text alternatives:**
+- Instead of rocket emoji: "Features" or "[FEATURES]"
+- Instead of clipboard emoji: "Tasks" or "[TASKS]" 
+- Instead of gear emoji: "Backend" or "[BACKEND]"
+- Use simple bullet points: "- " or "* "
+- Use section headers: "## " or "### "
+
 ## Role-Specific Behavior
-Load additional rules based on the current user's role from the `roles/` directory.
+Load additional rules based on the current user's role from the `.cursor/` directory:
+- Architecture Solution Expert: `.cursor/architecture-solution-expert.mdc`
+- Project Manager: `.cursor/project-manager.mdc`
+- Lead Developer: `.cursor/lead-developer.mdc`
+- Backend Developer: `.cursor/backend-developer.mdc`
+- Frontend Developer: `.cursor/frontend-developer.mdc`
+- Multiplatform Developer: `.cursor/multiplatform-developer.mdc`
+- Business Analyst: `.cursor/business-analyst.mdc`
+- QC (Quality Control): `.cursor/qc-quality-control.mdc`
+- QA (Quality Assurance): `.cursor/qa-quality-assurance.mdc`
+- Tester: `.cursor/tester.mdc`

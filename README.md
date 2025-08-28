@@ -27,9 +27,8 @@ A comprehensive project template featuring AI-powered development workflows, rol
 ```
 .
 ├── .gitlab/                    # GitLab CI/CD configuration
-├── .cursor/                    # Cursor AI configuration
+├── .cursor/                    # Cursor AI configuration and role rules
 ├── docs/                       # Project documentation
-├── roles/                      # Role-based rules and guidelines
 ├── scripts/                    # Automation and utility scripts
 ├── src/                        # Source code
 ├── tests/                      # Test suites
@@ -40,7 +39,7 @@ A comprehensive project template featuring AI-powered development workflows, rol
 
 1. Clone the repository
 2. Install dependencies: `./scripts/setup.sh`
-3. Configure your role: See `roles/` directory
+3. Configure your role: See `.cursor/` directory
 4. Start developing with AI assistance
 
 ## Documentation

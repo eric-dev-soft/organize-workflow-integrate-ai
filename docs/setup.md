@@ -74,31 +74,31 @@ npm run prepare
 
 This project supports role-based development workflows. Configure your role:
 
-1. **Choose your role** from the `roles/` directory
+1. **Choose your role** from the `.cursor/` directory
 2. **Apply role-specific settings**:
    ```bash
    # Example for Backend Developer
-   cp roles/backend-developer.mdc .cursor/role.md
+   cp .cursor/backend-developer.mdc .cursor/active-role.md
    ```
 
 ### Available Roles
 
-- **Architecture Solution Expert** (`architecture-solution-expert.mdc`)
-- **Project Manager** (`project-manager.mdc`)
-- **Lead Developer** (`lead-developer.mdc`)
-- **Backend Developer** (`backend-developer.mdc`)
-- **Frontend Developer** (`frontend-developer.mdc`)
-- **Multiplatform Developer** (`multiplatform-developer.mdc`)
-- **Business Analyst** (`business-analyst.mdc`)
-- **QC (Quality Control)** (`qc-quality-control.mdc`)
-- **QA (Quality Assurance)** (`qa-quality-assurance.mdc`)
-- **Tester** (`tester.mdc`)
+- **Architecture Solution Expert** (`.cursor/architecture-solution-expert.mdc`)
+- **Project Manager** (`.cursor/project-manager.mdc`)
+- **Lead Developer** (`.cursor/lead-developer.mdc`)
+- **Backend Developer** (`.cursor/backend-developer.mdc`)
+- **Frontend Developer** (`.cursor/frontend-developer.mdc`)
+- **Multiplatform Developer** (`.cursor/multiplatform-developer.mdc`)
+- **Business Analyst** (`.cursor/business-analyst.mdc`)
+- **QC (Quality Control)** (`.cursor/qc-quality-control.mdc`)
+- **QA (Quality Assurance)** (`.cursor/qa-quality-assurance.mdc`)
+- **Tester** (`.cursor/tester.mdc`)
 
 ## AI Integration
 
 ### Cursor AI Configuration
 
-The project includes comprehensive AI rules in `.cursorrules` and role-specific configurations in the `roles/` directory.
+The project includes comprehensive AI rules in `.cursorrules` and role-specific configurations in the `.cursor/` directory.
 
 ### Using AI Assistance
 
@@ -238,8 +238,8 @@ The project includes a comprehensive GitLab CI/CD pipeline with:
 
 ### Getting Help
 
-- Check the [FAQ](docs/faq.md)
-- Review [troubleshooting guide](docs/troubleshooting.md)
+- Check the FAQ documentation
+- Review troubleshooting guide
 - Create an issue in the project repository
 - Contact the development team
 

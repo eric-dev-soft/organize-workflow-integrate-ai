@@ -13,7 +13,7 @@ Our project employs a role-based development approach where:
 
 ## Role Overview
 
-### ÌøóÔ∏è Architecture Solution Expert
+### Architecture Solution Expert
 **Focus**: System design, technical architecture, and scalability
 
 **Key Responsibilities**:
@@ -24,7 +24,7 @@ Our project employs a role-based development approach where:
 
 **AI Assistance**: Architectural pattern suggestions, scalability analysis, technology recommendations
 
-### Ì≥ã Project Manager
+### Project Manager
 **Focus**: Project coordination, timeline management, and stakeholder communication
 
 **Key Responsibilities**:
@@ -35,7 +35,7 @@ Our project employs a role-based development approach where:
 
 **AI Assistance**: Project planning, risk analysis, progress tracking, reporting
 
-### Ì±®‚ÄçÌ≤º Lead Developer
+### Lead Developer
 **Focus**: Technical leadership, code quality, and team mentorship
 
 **Key Responsibilities**:
@@ -46,7 +46,7 @@ Our project employs a role-based development approach where:
 
 **AI Assistance**: Code review guidance, technical decision support, mentoring strategies
 
-### ‚öôÔ∏è Backend Developer
+### Backend Developer
 **Focus**: Server-side development, APIs, and system integration
 
 **Key Responsibilities**:
@@ -57,7 +57,7 @@ Our project employs a role-based development approach where:
 
 **AI Assistance**: API design patterns, database optimization, security implementations
 
-### Ìæ® Frontend Developer
+### Frontend Developer
 **Focus**: User interface, user experience, and client-side functionality
 
 **Key Responsibilities**:
@@ -68,7 +68,7 @@ Our project employs a role-based development approach where:
 
 **AI Assistance**: UI/UX patterns, performance optimization, accessibility improvements
 
-### Ì≥± Multiplatform Developer
+### Multiplatform Developer
 **Focus**: Cross-platform applications and device compatibility
 
 **Key Responsibilities**:
@@ -79,7 +79,7 @@ Our project employs a role-based development approach where:
 
 **AI Assistance**: Cross-platform patterns, platform-specific optimizations, compatibility solutions
 
-### Ì≤º Business Analyst
+### Business Analyst
 **Focus**: Requirements analysis, business processes, and stakeholder needs
 
 **Key Responsibilities**:
@@ -90,7 +90,7 @@ Our project employs a role-based development approach where:
 
 **AI Assistance**: Requirements clarification, process optimization, stakeholder communication
 
-### Ì¥ç Quality Control (QC)
+### Quality Control (QC)
 **Focus**: Code quality, standards compliance, and process adherence
 
 **Key Responsibilities**:
@@ -101,7 +101,7 @@ Our project employs a role-based development approach where:
 
 **AI Assistance**: Quality metrics analysis, standards enforcement, compliance checking
 
-### Ì∑™ Quality Assurance (QA)
+### Quality Assurance (QA)
 **Focus**: Testing strategy, test automation, and quality processes
 
 **Key Responsibilities**:
@@ -112,7 +112,7 @@ Our project employs a role-based development approach where:
 
 **AI Assistance**: Test case generation, automation strategies, quality analysis
 
-### Ì¥¨ Tester
+### Tester
 **Focus**: Test execution, defect identification, and validation
 
 **Key Responsibilities**:
@@ -149,7 +149,7 @@ Our project employs a role-based development approach where:
 
 ### Role-Specific Guidelines
 
-Each role has detailed guidelines in their respective `.mdc` files in the `roles/` directory. These files contain:
+Each role has detailed guidelines in their respective `.mdc` files in the `.cursor/` directory. These files contain:
 
 - Specific responsibilities and focus areas
 - AI assistance preferences and guidelines
@@ -162,7 +162,7 @@ Each role has detailed guidelines in their respective `.mdc` files in the `roles
 ### Setting Up Your Role
 
 1. **Identify your primary role** from the list above
-2. **Review the role-specific file** in `roles/[role-name].mdc`
+2. **Review the role-specific file** in `.cursor/[role-name].mdc`
 3. **Configure your development environment** with role-specific settings
 4. **Customize AI assistance** based on your role's needs
 
@@ -215,4 +215,4 @@ Each role has specific success metrics:
 - **Stakeholder input** on role value and impact
 - **Process optimization** based on role experiences
 
-For detailed role-specific guidelines, refer to the individual `.mdc` files in the `roles/` directory.
+For detailed role-specific guidelines, refer to the individual `.mdc` files in the `.cursor/` directory.
